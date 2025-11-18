@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oldagram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header flex-container">
+            <img class="img-logo" src="images/logo.png" alt="Logo Oldagram.">
+            <img class="img-user" src="./images/user-avatar.png" alt="Dipinto del primo piano di Van Gogh.">
+        </header>
+
+        <main>
+            <div class="flex-container">
+                <img id="avatar" class="img-user" src="./images/avatars/avatar-vangogh.jpg"
+                    alt="Icona con primo piano dell'autore del post">
+                <div class="text-author">
+                    <h1 class="heading-primary" id="name">Vincent van Gogh</h1>
+                    <p class="name-author" id="location">Zundert, Netherlands</p>
+                </div>
+            </div>
+            <img class="img-post" id="post" src="./images/posts/post-vangogh.jpg"
+                alt="Quadro del primo piano di Van Gogh.">
+        </main>
+
+        <section class="flex-container section">
+            <div class="flex-container social-section">
+                <img class="social-icon icon-heart" src="./images/icons/icon-heart.png" alt="">
+                <img class="social-icon icon-comment" src="./images/icons/icon-comment.png" alt="">
+                <img class="social-icon icon-dm" src="./images/icons/icon-dm.png" alt="">
+            </div>
+
+            <div class="flex-container social-text">
+                <p><strong id="likes">21</strong> likes</p>
+                <p><strong id="username">vincey1853</strong> <span id="comment">just took a few mushrooms lol</span></p>
+            </div>
+            <button id="btn" class="btn">Cliccami!</button>
+        </section>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
